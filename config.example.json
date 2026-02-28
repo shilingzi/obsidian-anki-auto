@@ -1,0 +1,9 @@
+{
+  "vault_path": "/Users/shiling/Library/Mobile Documents/iCloud~md~obsidian/Documents/My_Organized_Life",
+  "watch_dirs": ["00_WorkBench"],
+  "anki_connect_url": "http://localhost:8765",
+  "deck_name": "Obsidian::每日学习",
+  "note_type": "问答题",
+  "hours_threshold": 24,
+  "tags": ["obsidian-auto", "daily-review"]
+}

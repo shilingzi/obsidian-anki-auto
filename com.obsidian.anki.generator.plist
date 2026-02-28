@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.obsidian.anki.generator</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/shiling/Library/Mobile Documents/iCloud~md~obsidian/Documents/My_Organized_Life/.claude/anki_generator/anki_auto_generator.py</string>
+    </array>
+
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>22</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/shiling/Library/Logs/ObsidianAnki/anki_generator.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/shiling/Library/Logs/ObsidianAnki/anki_generator_error.log</string>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PYTHONPATH</key>
+        <string>/usr/local/lib/python3.13/site-packages:/usr/local/lib/python3.12/site-packages:/usr/local/lib/python3.11/site-packages:/usr/local/lib/python3.10/site-packages:/usr/local/lib/python3.9/site-packages:/Library/Python/3.13/site-packages:/Library/Python/3.12/site-packages:/Library/Python/3.11/site-packages:/Library/Python/3.10/site-packages:/Library/Python/3.9/site-packages</string>
+    </dict>
+</dict>
+</plist>
